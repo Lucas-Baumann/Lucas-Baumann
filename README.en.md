@@ -54,6 +54,7 @@
 
 | Project | Description | Stack | Links |
 | :--- | :--- | :--- | :--- |
+| **[Hestia](https://github.com/Lucas-Baumann/Hestia)** | Fullstack & mobile ecosystem for shared household finance, NFC-e receipt scanning, boleto bill reader, offline-first shopping list, and price intelligence. | `React Native` `Expo` `React` `Fastify` `Prisma` `PostgreSQL` `TypeScript` | [Code](https://github.com/Lucas-Baumann/Hestia) · [Demo ▶](https://hestia-coral.vercel.app/) |
 | **[done-flow](https://github.com/Lucas-Baumann/done-flow)** | Mobile task manager with custom categories and offline-first local storage. | `React Native` `Expo` `TypeScript` `SQLite` | [Code](https://github.com/Lucas-Baumann/done-flow) |
 | **[VampHunter](https://github.com/Lucas-Baumann/VampHunter)** | Smart job search automation across 9 platforms + ATS resume optimization (GUI & CLI). | `Python` `GUI / CLI` `ATS / AI` | [Code](https://github.com/Lucas-Baumann/VampHunter) |
 | **[Amigos Peludos](https://github.com/Lucas-Baumann/Site-para-adocao-de-animais)** | Full web app for an animal shelter featuring an adoption gallery, donations, and contact form. | `React` `TypeScript` `Vite` `Tailwind` | [Code](https://github.com/Lucas-Baumann/Site-para-adocao-de-animais) · [Demo ▶](https://lucas-baumann.github.io/Site-para-adocao-de-animais/) |
